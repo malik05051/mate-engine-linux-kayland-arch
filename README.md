@@ -199,6 +199,10 @@ this fork.
 
 ## Development and bug reports
 
+Maintainers: see [MAINTAINING.md](MAINTAINING.md) for the manual branch, check,
+release, and upstream-sync workflow (the repository has no CI). AI coding
+agents: see [AGENTS.md](AGENTS.md).
+
 Unity renders the avatar; a separate native Wayland presenter displays its RGBA
 frames and forwards input. KWin integration supplies desktop geometry and window
 operations. Technical details live in the [presenter documentation](Native/WaylandPresenter/README.md)
